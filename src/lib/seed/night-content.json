@@ -1,0 +1,360 @@
+{
+  "project": {
+    "name": "PHANTOM — Humanity Museum 2046",
+    "description": "Un musée virtuel visité en 2046 : quatre salles, des œuvres qui racontent l'humanité et un guide, PHANTOM, qui répond aux questions du visiteur à partir des fiches du musée.",
+    "objectives": [
+      "Un parcours complet du hall à la salle 2046",
+      "Un guide qui ne répond qu'à partir des fiches",
+      "Fluide sur téléphone",
+      "Une démonstration de trois minutes"
+    ],
+    "progress": 100
+  },
+  "photoEvent": "Photo d'équipe à minuit",
+  "templateColors": {
+    "Aurora": {
+      "from": "#7c3aed",
+      "to": "#06b6d4",
+      "text": "#ffffff"
+    },
+    "Midnight": {
+      "from": "#020617",
+      "to": "#1e3a8a",
+      "text": "#e0f2fe"
+    },
+    "Neon Bug": {
+      "from": "#be185d",
+      "to": "#7c3aed",
+      "text": "#fdf4ff"
+    }
+  },
+  "stories": [
+    {
+      "key": "etape-22h",
+      "created_at": "2026-12-03T22:00:00Z",
+      "kind": "progress_summary",
+      "style": "professional",
+      "status": "approved",
+      "is_public": true,
+      "title": "Point d'étape de 22 h",
+      "events": [
+        "Top départ de la Nuit de l'Info",
+        "L'idée : un musée de l'humanité visité en 2046",
+        "Modèle de données : salles, œuvres, visiteurs",
+        "API des œuvres en service",
+        "Première salle visitable : « Les Origines »",
+        "Navigation entre les salles et plan du musée"
+      ],
+      "content": "Cinq heures après le départ donné à 16 h 39, le musée a un hall, une première salle et un plan.\n\nL'idée a été arrêtée à 17 h 20 : un musée de l'humanité visité en 2046, avec un guide nommé PHANTOM. Le modèle de données était prêt à 19 h 10 et l'API des œuvres à 20 h 15.\n\nÀ 21 h 10, la salle « Les Origines » est devenue visitable de bout en bout. À 21 h 55, le plan interactif permettait de passer d'une salle à l'autre.\n\n**Reste à faire :** trois salles, les animations et le guide."
+    },
+    {
+      "key": "photo-minuit",
+      "created_at": "2026-12-04T00:30:00Z",
+      "kind": "anecdotes",
+      "style": "humorous",
+      "status": "approved",
+      "is_public": true,
+      "title": "Minuit, tout le monde sourit (ou presque)",
+      "events": [
+        "Pause dîner",
+        "Photo d'équipe à minuit"
+      ],
+      "content": "À 20 h 40, l'équipe a officiellement fait une pause dîner. Officieusement, la conversation est revenue au nom des salles avant la fin du repas.\n\nÀ 0 h 21, tout le monde s'est tourné vers l'objectif pour la photo des coulisses, devant les écrans restés allumés."
+    },
+    {
+      "key": "guide-invente",
+      "created_at": "2026-12-04T01:40:00Z",
+      "kind": "problem_solving",
+      "style": "cinematic",
+      "status": "published",
+      "is_public": true,
+      "title": "Le guide qui inventait des œuvres",
+      "events": [
+        "Le guide ne répond qu'à partir des fiches du musée",
+        "Le guide PHANTOM répond pour la première fois",
+        "Le guide cite une œuvre qui n'existe pas",
+        "Guide corrigé : il s'en tient aux fiches"
+      ],
+      "content": "0 h 40. Une question, une bulle, une réponse : PHANTOM parle pour la première fois.\n\n1 h 05. Sur une question vague, le guide décrit une pièce qui n'est dans aucune salle. Un guide de musée qui invente des œuvres, c'est exactement ce que l'équipe voulait éviter : la règle fixée à 23 h 50 disait qu'il ne devait répondre qu'à partir des fiches.\n\n1 h 35. Corrigé. Quand la réponse n'est pas dans les fiches, le guide le dit et propose une œuvre de la salle."
+    },
+    {
+      "key": "trois-heures",
+      "created_at": "2026-12-04T03:10:00Z",
+      "kind": "features",
+      "style": "tech",
+      "status": "draft",
+      "is_public": false,
+      "title": "Ce que le musée sait faire à 3 h",
+      "events": [
+        "Transitions animées entre les salles",
+        "Livre d'or des visiteurs",
+        "Optimisation : images compressées et chargement différé",
+        "Deux nouvelles salles : « Les Machines » et « Les Voix »"
+      ],
+      "content": "- **Trois salles** : Les Origines, Les Machines et Les Voix.\n- **Transitions** : un fondu lumineux d'une salle à l'autre.\n- **Livre d'or** : les messages sont enregistrés puis relus avant affichage.\n- **Performances** : images redimensionnées et chargées à l'approche, animations réduites sur demande."
+    },
+    {
+      "key": "recit-complet",
+      "created_at": "2026-12-04T08:20:00Z",
+      "kind": "full_narrative",
+      "style": "inspiring",
+      "status": "published",
+      "is_public": true,
+      "title": "Une nuit pour bâtir un musée",
+      "events": [
+        "Top départ de la Nuit de l'Info",
+        "L'idée : un musée de l'humanité visité en 2046",
+        "Première salle visitable : « Les Origines »",
+        "Transitions animées entre les salles",
+        "Le guide PHANTOM répond pour la première fois",
+        "Guide corrigé : il s'en tient aux fiches",
+        "Les animations saccadent sur les téléphones modestes",
+        "Optimisation : images compressées et chargement différé",
+        "Coup de fatigue de 4 h",
+        "Salle finale : « 2046 »",
+        "Le musée est en ligne",
+        "Projet rendu"
+      ],
+      "content": "À 16 h 39, il n'y avait qu'un sujet et douze personnes autour d'une table.\n\nÀ 17 h 20, une idée : un musée de l'humanité que l'on visiterait en 2046. À 21 h 10, la première salle, « Les Origines », se visitait de bout en bout. À 23 h 05, on passait d'une salle à l'autre dans un fondu lumineux.\n\nLa nuit a eu ses obstacles. Le guide PHANTOM a répondu pour la première fois à 0 h 40, puis s'est mis à inventer une œuvre ; il a été corrigé à 1 h 35. À 2 h 10, les animations saccadaient sur les téléphones modestes ; à 2 h 40, les images étaient allégées. À 4 h 05, c'est l'équipe qui a faibli.\n\nÀ 4 h 30, la dernière salle, « 2046 », était prête. À 6 h 50, le musée était en ligne. À 8 h 15, le projet était rendu."
+    }
+  ],
+  "posts": [
+    {
+      "key": "li-etape",
+      "created_at": "2026-12-03T22:05:00Z",
+      "platform": "linkedin",
+      "format": "progress",
+      "status": "approved",
+      "is_public": true,
+      "template": "Aurora",
+      "storyKey": "etape-22h",
+      "title": "Cinq heures, une salle, un plan",
+      "description": "Point d'étape de l'équipe PHANTOM.exe à 22 h.",
+      "headline": "Une salle ouverte en 5 h",
+      "body": "Point d'étape de PHANTOM.exe à la Nuit de l'Info.\n\nDépart à 16 h 39. À 21 h 10, la première salle de notre musée, « Les Origines », se visite de bout en bout. À 21 h 55, un plan interactif relie les salles.\n\nProchaine étape : donner une voix au guide.",
+      "hashtags": [
+        "NuitDeLInfo",
+        "HumanityMuseum2046",
+        "PHANTOMexe"
+      ],
+      "cta": "Suivez la suite sur notre page publique.",
+      "events": [
+        "Top départ de la Nuit de l'Info",
+        "Première salle visitable : « Les Origines »",
+        "Navigation entre les salles et plan du musée"
+      ]
+    },
+    {
+      "key": "ig-photo",
+      "created_at": "2026-12-04T00:35:00Z",
+      "platform": "instagram",
+      "format": "post",
+      "status": "approved",
+      "is_public": true,
+      "template": "Aurora",
+      "storyKey": "photo-minuit",
+      "title": "Minuit dans les coulisses",
+      "description": "La photo d'équipe de minuit.",
+      "headline": "Minuit, toujours debout",
+      "body": "0 h 21. Photo d'équipe devant les écrans.\n\nLe musée a une salle, un plan et des transitions. Le guide arrive.",
+      "hashtags": [
+        "NuitDeLInfo",
+        "Coulisses",
+        "PHANTOMexe",
+        "HumanityMuseum2046",
+        "Hackathon"
+      ],
+      "cta": "Dites-nous quelle salle vous visiteriez en premier.",
+      "events": [
+        "Photo d'équipe à minuit"
+      ]
+    },
+    {
+      "key": "x-guide",
+      "created_at": "2026-12-04T01:45:00Z",
+      "platform": "x",
+      "format": "post",
+      "status": "published",
+      "is_public": true,
+      "template": "Neon Bug",
+      "storyKey": "guide-invente",
+      "title": "Notre guide inventait des œuvres",
+      "description": "Un bug du guide, trouvé et corrigé en trente minutes.",
+      "headline": "Bug corrigé à 1 h 35",
+      "body": "1 h 05 : notre guide de musée décrit une œuvre qui n'existe pas.\n1 h 35 : corrigé. S'il ne sait pas, il le dit.",
+      "hashtags": [
+        "NuitDeLInfo",
+        "PHANTOMexe"
+      ],
+      "cta": "",
+      "events": [
+        "Le guide cite une œuvre qui n'existe pas",
+        "Guide corrigé : il s'en tient aux fiches"
+      ]
+    },
+    {
+      "key": "tt-salles",
+      "created_at": "2026-12-04T04:40:00Z",
+      "platform": "tiktok",
+      "format": "script",
+      "status": "draft",
+      "is_public": false,
+      "template": "Midnight",
+      "storyKey": null,
+      "title": "Quatre salles en une nuit",
+      "description": "Script court pour présenter les salles.",
+      "headline": "4 salles, 1 nuit",
+      "body": "[Plan 1 — le hall] « Bienvenue en 2046. »\n[Plan 2 — Les Origines] « Première salle ouverte à 21 h 10. »\n[Plan 3 — Les Machines, Les Voix] « Deux de plus à 3 h. »\n[Plan 4 — 2046] « La dernière à 4 h 30. Vous laissez un message au futur. »",
+      "hashtags": [
+        "NuitDeLInfo",
+        "HumanityMuseum2046"
+      ],
+      "cta": "Le lien du musée est dans la bio.",
+      "events": [
+        "Première salle visitable : « Les Origines »",
+        "Deux nouvelles salles : « Les Machines » et « Les Voix »",
+        "Salle finale : « 2046 »"
+      ]
+    },
+    {
+      "key": "li-rendu",
+      "created_at": "2026-12-04T08:25:00Z",
+      "platform": "linkedin",
+      "format": "achievements",
+      "status": "approved",
+      "is_public": true,
+      "template": "Aurora",
+      "storyKey": "recit-complet",
+      "title": "Projet rendu : Humanity Museum 2046",
+      "description": "Bilan de la nuit de PHANTOM.exe.",
+      "headline": "Rendu à 8 h 15",
+      "body": "PHANTOM — Humanity Museum 2046 est rendu.\n\nEn une nuit : quatre salles, un guide qui répond à partir des fiches du musée, un livre d'or et une mise en ligne à 6 h 50.\n\nMerci à toute l'équipe PHANTOM.exe.",
+      "hashtags": [
+        "NuitDeLInfo",
+        "HumanityMuseum2046",
+        "PHANTOMexe",
+        "TravailDEquipe"
+      ],
+      "cta": "Visitez le musée et laissez un message en 2046.",
+      "events": [
+        "Le musée est en ligne",
+        "Projet rendu"
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "created_at": "2026-12-04T03:15:00Z",
+      "aspect": "9:16",
+      "title": "PHANTOM.exe — la nuit jusqu'à 3 h",
+      "events": [
+        "Top départ de la Nuit de l'Info",
+        "L'idée : un musée de l'humanité visité en 2046",
+        "Première salle visitable : « Les Origines »",
+        "Transitions animées entre les salles",
+        "Photo d'équipe à minuit",
+        "Le guide PHANTOM répond pour la première fois",
+        "Guide corrigé : il s'en tient aux fiches"
+      ]
+    },
+    {
+      "created_at": "2026-12-04T08:30:00Z",
+      "aspect": "16:9",
+      "title": "Humanity Museum 2046 — le making-of",
+      "events": [
+        "Top départ de la Nuit de l'Info",
+        "L'idée : un musée de l'humanité visité en 2046",
+        "Première salle visitable : « Les Origines »",
+        "Photo d'équipe à minuit",
+        "Le guide PHANTOM répond pour la première fois",
+        "Salle finale : « 2046 »",
+        "Le musée est en ligne",
+        "Projet rendu"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "created_at": "2026-12-03T21:15:00Z",
+      "kind": "activity",
+      "target": "Première salle visitable : « Les Origines »",
+      "body": "Premier parcours complet, bravo à toute l'équipe."
+    },
+    {
+      "created_at": "2026-12-04T00:25:00Z",
+      "kind": "activity",
+      "target": "Photo d'équipe à minuit",
+      "body": "À garder pour la présentation finale."
+    },
+    {
+      "created_at": "2026-12-04T01:38:00Z",
+      "kind": "activity",
+      "target": "Guide corrigé : il s'en tient aux fiches",
+      "body": "Vérifié sur trois questions hors sujet : il répond qu'il ne sait pas."
+    },
+    {
+      "created_at": "2026-12-04T01:50:00Z",
+      "kind": "story",
+      "target": "guide-invente",
+      "body": "Bon récit, on le garde pour la page publique."
+    },
+    {
+      "created_at": "2026-12-04T08:30:00Z",
+      "kind": "post",
+      "target": "li-rendu",
+      "body": "Validé pour publication."
+    }
+  ],
+  "reactions": [
+    {
+      "kind": "activity",
+      "target": "Première salle visitable : « Les Origines »",
+      "emoji": "rocket"
+    },
+    {
+      "kind": "activity",
+      "target": "Transitions animées entre les salles",
+      "emoji": "fire"
+    },
+    {
+      "kind": "activity",
+      "target": "Photo d'équipe à minuit",
+      "emoji": "like"
+    },
+    {
+      "kind": "activity",
+      "target": "Pause dîner",
+      "emoji": "laugh"
+    },
+    {
+      "kind": "activity",
+      "target": "Guide corrigé : il s'en tient aux fiches",
+      "emoji": "clap"
+    },
+    {
+      "kind": "activity",
+      "target": "Le musée est en ligne",
+      "emoji": "rocket"
+    },
+    {
+      "kind": "activity",
+      "target": "Projet rendu",
+      "emoji": "like"
+    },
+    {
+      "kind": "story",
+      "target": "recit-complet",
+      "emoji": "like"
+    },
+    {
+      "kind": "story",
+      "target": "guide-invente",
+      "emoji": "fire"
+    },
+    {
+      "kind": "post",
+      "target": "li-rendu",
+      "emoji": "clap"
+    }
+  ]
+}

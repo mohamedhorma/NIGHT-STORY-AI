@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+/* Theme is driven by <html data-theme="dark|light"> (see src/app/layout.tsx). */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  --color-night-950: #03040b;
+  --color-night-900: #070a1a;
+  --color-night-800: #0c1130;
+  --color-night-700: #141a45;
+  --color-aurora-violet: #8b5cf6;
+  --color-aurora-cyan: #22d3ee;
+  --color-aurora-pink: #ec4899;
+  /* A white that never flips with the theme: text on gradients, photos, solid accents. */
+  --color-snow: #ffffff;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+}
+
+:root {
+  color-scheme: dark;
+  --fg: #e6e8f2;
+  --sky-top: var(--color-night-900);
+  --sky-bottom: var(--color-night-950);
+  --sky-violet: rgb(139 92 246 / 0.22);
+  --sky-cyan: rgb(34 211 238 / 0.14);
+  --sky-pink: rgb(236 72 153 / 0.1);
+  --star: 255 255 255;
+  --glass-from: rgb(255 255 255 / 0.06);
+  --glass-to: rgb(255 255 255 / 0.025);
+  --glass-border: rgb(255 255 255 / 0.08);
+  --glass-shadow: none;
+  --well: rgb(0 0 0 / 0.25);
+  --gradient-text: linear-gradient(90deg, #c4b5fd, #22d3ee 55%, #f0abfc);
+  --chart-axis: #9c9c9c;
+  --chart-label: #efefef;
+  --chart-grid: rgb(255 255 255 / 0.06);
+  --chart-cursor: rgb(255 255 255 / 0.25);
+  --chart-band: rgb(255 255 255 / 0.04);
+}
+
+/*
+ * Light theme. The UI is written with dark-first utilities (text-white,
+ * bg-white/5, text-slate-400, text-cyan-300 …). Instead of touching every
+ * class, the light theme remaps the underlying Tailwind colour variables:
+ * "white" becomes ink, the night surfaces become paper, and pale tints
+ * become their deep counterparts. Use `snow` where white must stay white.
+ */
+[data-theme="light"] {
+  color-scheme: light;
+  --fg: #1e293b;
+
+  --color-white: #0f172a;
+  --color-night-950: #f5f6fb;
+  --color-night-900: #ffffff;
+  --color-night-800: #eef0f9;
+  --color-night-700: #dfe3f3;
+
+  --color-slate-200: #1e293b;
+  --color-slate-300: #334155;
+  --color-slate-400: #475569;
+  --color-slate-500: #64748b;
+  --color-slate-600: #94a3b8;
+
+  --color-violet-200: #5b21b6;
+  --color-violet-300: #6d28d9;
+  --color-violet-400: #7c3aed;
+  --color-cyan-100: #155e75;
+  --color-cyan-200: #0e7490;
+  --color-cyan-300: #0e7490;
+  --color-cyan-400: #0891b2;
+  --color-emerald-100: #065f46;
+  --color-emerald-200: #047857;
+  --color-emerald-300: #047857;
+  --color-emerald-400: #059669;
+  --color-amber-100: #92400e;
+  --color-amber-200: #b45309;
+  --color-amber-300: #b45309;
+  --color-amber-400: #d97706;
+  --color-rose-100: #9f1239;
+  --color-rose-200: #be123c;
+  --color-rose-300: #be123c;
+  --color-rose-400: #e11d48;
+  --color-fuchsia-200: #a21caf;
+  --color-fuchsia-400: #c026d3;
+
+  --sky-top: #ffffff;
+  --sky-bottom: #f5f6fb;
+  --sky-violet: rgb(139 92 246 / 0.16);
+  --sky-cyan: rgb(34 211 238 / 0.14);
+  --sky-pink: rgb(236 72 153 / 0.08);
+  --star: 99 102 241;
+  --glass-from: rgb(255 255 255 / 0.85);
+  --glass-to: rgb(255 255 255 / 0.65);
+  --glass-border: rgb(15 23 42 / 0.09);
+  --glass-shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  --well: rgb(15 23 42 / 0.06);
+  --gradient-text: linear-gradient(90deg, #7c3aed, #0891b2 55%, #c026d3);
+  --chart-axis: #64748b;
+  --chart-label: #1e293b;
+  --chart-grid: rgb(15 23 42 / 0.08);
+  --chart-cursor: rgb(15 23 42 / 0.25);
+  --chart-band: rgb(15 23 42 / 0.05);
+}
+
+html,
+body {
+  background: var(--color-night-950);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Layered night-sky background */
+.bg-night {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, var(--sky-violet), transparent 60%),
+    radial-gradient(900px 500px at 100% 0%, var(--sky-cyan), transparent 60%),
+    radial-gradient(800px 600px at 50% 120%, var(--sky-pink), transparent 60%),
+    linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+}
+
+.stars {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgb(var(--star) / 0.5), transparent),
+    radial-gradient(1px 1px at 120px 80px, rgb(var(--star) / 0.35), transparent),
+    radial-gradient(1.5px 1.5px at 200px 160px, rgb(var(--star) / 0.45), transparent),
+    radial-gradient(1px 1px at 320px 40px, rgb(var(--star) / 0.3), transparent),
+    radial-gradient(1px 1px at 260px 260px, rgb(var(--star) / 0.4), transparent);
+  background-size: 360px 300px;
+}
+
+.glass {
+  background: linear-gradient(180deg, var(--glass-from), var(--glass-to));
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.text-gradient {
+  background: var(--gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Inset panel: code chips, comment threads. */
+.well {
+  background: var(--well);
+}
+
+.glow-ring {
+  box-shadow: 0 0 0 1px rgb(139 92 246 / 0.35), 0 10px 40px -10px rgb(139 92 246 / 0.55);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-aurora-cyan);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgb(139 92 246 / 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.prose-story p { margin: 0 0 0.9em; line-height: 1.7; }
+.prose-story h1, .prose-story h2, .prose-story h3 { font-family: var(--font-display); font-weight: 600; margin: 1em 0 0.5em; }
+.prose-story ul { list-style: disc; padding-left: 1.25em; margin-bottom: 0.9em; }
+.prose-story strong { color: var(--color-white); }
